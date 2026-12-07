@@ -1,6 +1,6 @@
-# Meta-TGCN: Transferable Time-to-Green Prediction
+# A Meta-Learning Based Framework for Time-to-Green Prediction: Towards Generalizability and Explainability
 
-Code, data and pretrained models for
+This repository provides the implementation and experimental resources for the following paper:
 
 > B. Sun, Q. Wang, H. He, K. Yang, "A Meta-Learning Based Framework for Time-to-Green Prediction: Towards
 > Generalizability and Explainability." Under review at *IEEE Transactions on Intelligent Transportation Systems*.
