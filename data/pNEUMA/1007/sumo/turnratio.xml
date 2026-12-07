@@ -1,0 +1,12 @@
+<edgeRelations>
+    <interval begin="0" end="3000">
+        <edgeRelation from="168737311#7" to="L14" probability="0.7070147658402979"/>
+        <edgeRelation from="168737311#7" to="32295709" probability="0.23576533256489232"/>
+        <edgeRelation from="168737311#7" to="-168737311#11" probability="0.0572199015948098"/>
+        <edgeRelation from="32295538#0" to="-168737311#11" probability="0.05530262057848653"/>
+        <edgeRelation from="32295538#0" to="L14" probability="0.9446973794215136"/>
+        <edgeRelation from="E7_2" to="-168737311#11" probability="0.04562008474600622"/>
+        <edgeRelation from="E7_2" to="L14" probability="0.6707171577894802"/>
+        <edgeRelation from="E7_2" to="32295709" probability="0.28366275746451364"/>
+    </interval>
+</edgeRelations>

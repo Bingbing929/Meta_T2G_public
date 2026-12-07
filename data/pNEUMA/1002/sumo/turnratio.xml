@@ -1,0 +1,7 @@
+<edgeRelations>
+    <interval begin="0" end="3000">
+        <edgeRelation from="E2_2" to="E3" probability="1.0"/>
+        <edgeRelation from="on_R2" to="E3" probability="1.0"/>
+        <edgeRelation from="on_R3" to="E3" probability="1.0"/>
+    </interval>
+</edgeRelations>

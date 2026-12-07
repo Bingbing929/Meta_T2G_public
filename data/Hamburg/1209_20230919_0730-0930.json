@@ -1,0 +1,70 @@
+{
+ "tls": "1209",
+ "date": "2023-09-19",
+ "window": "07:30-09:30",
+ "tz": "Europe/Berlin",
+ "nodes": {
+  "K1_0": {
+   "ingress_lane": "28",
+   "signal_group": "K1",
+   "signal_ds": 62546,
+   "detector_ds": 62735,
+   "green_frac": 0.5536731009582002,
+   "occupied_frac": 0.10179141785863074
+  },
+  "K1_1": {
+   "ingress_lane": "27",
+   "signal_group": "K1",
+   "signal_ds": 83989,
+   "detector_ds": 83995,
+   "green_frac": 0.5536731009582002,
+   "occupied_frac": 0.21677544785446465
+  },
+  "K2_0": {
+   "ingress_lane": "9",
+   "signal_group": "K2",
+   "signal_ds": 62490,
+   "detector_ds": 62507,
+   "green_frac": 0.5139563949451466,
+   "occupied_frac": 0.26621302596861546
+  },
+  "K2_1": {
+   "ingress_lane": "8",
+   "signal_group": "K2",
+   "signal_ds": 85112,
+   "detector_ds": 85127,
+   "green_frac": 0.5139563949451466,
+   "occupied_frac": 0.20469379252881545
+  },
+  "K3_0": {
+   "ingress_lane": "26",
+   "signal_group": "K3",
+   "signal_ds": 84091,
+   "detector_ds": 83972,
+   "green_frac": 0.1763643938341897,
+   "occupied_frac": 0.5803360644354951
+  },
+  "K5_0": {
+   "ingress_lane": "2",
+   "signal_group": "K5",
+   "signal_ds": 62540,
+   "detector_ds": 62518,
+   "green_frac": 0.07512845438133593,
+   "occupied_frac": 0.6847660047215665
+  },
+  "K5_1": {
+   "ingress_lane": "1",
+   "signal_group": "K5",
+   "signal_ds": 62513,
+   "detector_ds": 62519,
+   "green_frac": 0.07512845438133593,
+   "occupied_frac": 0.19205665879738926
+  }
+ },
+ "green_repairs_by_signal_group": {
+  "K1": 0,
+  "K2": 0,
+  "K3": 0,
+  "K5": 0
+ }
+}

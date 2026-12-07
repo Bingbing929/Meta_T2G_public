@@ -1,0 +1,7 @@
+<routes>inputflow
+    <vType id="HV" carFollowModel="IDM" minGap="2" tau="1" accel="2" decel="2" maxSpeed="60"/>
+    <interval begin="0" end="3000">
+        <flow id="10976960#0_flow" from="10976960#0" probability="0.0801" vType="HV"/>
+        <flow id="32357772#10_flow" from="32357772#10" probability="0.0293" vType="HV"/>
+    </interval>
+    </routes>

@@ -1,0 +1,6 @@
+<additional>
+    <inductionLoop id="e1_219362015#5_0" lane="219362015#5_0" pos="-21.560000000000002" length="3.10" period="10.00" file="NUL"/>
+    <inductionLoop id="e1_299506410#0_0" lane="299506410#0_0" pos="-30" length="3.10" period="10.00" file="NUL"/>
+    <inductionLoop id="e1_299506410#0_1" lane="299506410#0_1" pos="-30" length="3.10" period="10.00" file="NUL"/>
+    <inductionLoop id="e1_299506410#0_2" lane="299506410#0_2" pos="-30" length="3.10" period="10.00" file="NUL"/>
+</additional>

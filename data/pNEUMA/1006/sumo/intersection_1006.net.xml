@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<net xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+    
+    <location netOffset="-1507.98,-1064.44" convBoundary="-87.65000000000009,-70.43000000000006,63.680000000000064,66.54999999999995" origBoundary="23.714036,37.973578,23.770456,38.022834" projParameter="+proj=utm +zone=34 +ellps=WGS84 +datum=WGS84 +units=m +no_defs" />
+    
+    <edge id=":1006_0" function="internal">
+        <lane id=":1006_0_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="6.59" length="9.34" shape="1514.92,1063.06 1513.58,1065.47 1513.24,1067.63 1513.91,1069.56 1515.57,1071.23" />
+    </edge>
+    <edge id=":1006_1" function="internal">
+        <lane id=":1006_1_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="11.08" shape="1514.92,1063.06 1508.38,1072.02" />
+        <lane id=":1006_1_1" index="1" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="11.08" shape="1512.34,1061.18 1505.80,1070.13" />
+        <lane id=":1006_1_2" index="2" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="11.08" shape="1509.75,1059.29 1503.21,1068.24" />
+        <lane id=":1006_1_3" index="3" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="11.08" shape="1507.16,1057.41 1500.63,1066.35" />
+    </edge>
+    <edge id=":1006_5" function="internal">
+        <lane id=":1006_5_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="20.15" shape="1499.92,1058.54 1515.57,1071.23" />
+    </edge>
+    <edge id=":1006_6" function="internal">
+        <lane id=":1006_6_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="7.28" length="11.58" shape="1499.92,1058.54 1502.66,1061.00 1504.13,1063.44 1504.31,1065.85 1503.21,1068.24" />
+        <lane id=":1006_6_1" index="1" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="6.48" length="8.93" shape="1499.92,1058.54 1501.54,1060.18 1502.19,1062.02 1501.89,1064.08 1500.63,1066.35" />
+    </edge>
+    <edge id="E6_2" from="10051" to="1006" priority="12" type="highway.primary" spreadType="center" shape="1556.24,996.73 1552.29,1002.11 1522.50,1044.17 1522.13,1044.70 1513.37,1056.99 1511.90,1059.06 1507.98,1064.44">
+        <lane id="E6_2_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="77.80" shape="1560.02,999.69 1556.18,1004.92 1526.42,1046.94 1526.05,1047.47 1517.28,1059.78 1515.79,1061.87 1514.92,1063.06" />
+        <lane id="E6_2_1" index="1" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="77.80" shape="1557.44,997.79 1553.59,1003.05 1523.81,1045.09 1523.44,1045.62 1514.67,1057.92 1513.20,1060.00 1512.34,1061.18" />
+        <lane id="E6_2_2" index="2" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="77.80" shape="1554.86,995.90 1550.99,1001.17 1521.19,1043.25 1520.82,1043.78 1512.07,1056.06 1510.60,1058.12 1509.75,1059.29" />
+        <lane id="E6_2_3" index="3" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="77.80" shape="1552.29,994.01 1548.40,999.30 1518.58,1041.40 1518.21,1041.93 1509.46,1054.20 1508.01,1056.25 1507.16,1057.41" />
+    </edge>
+    <edge id="E7_1" from="1006" to="10061" priority="12" type="highway.primary" spreadType="center" shape="1507.98,1064.44 1495.55,1081.41 1493.31,1084.66 1485.22,1096.38 1480.99,1102.49 1474.93,1111.01 1470.19,1117.67 1467.39,1120.84 1464.95,1123.23 1462.53,1125.40 1459.65,1127.65">
+        <lane id="E7_1_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="73.24" shape="1508.38,1072.02 1499.46,1084.19 1497.26,1087.39 1489.17,1099.11 1484.92,1105.25 1478.84,1113.79 1473.95,1120.66 1470.87,1124.15 1468.23,1126.73 1465.61,1129.08 1463.17,1130.99" />
+        <lane id="E7_1_1" index="1" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="73.24" shape="1505.80,1070.13 1496.85,1082.34 1494.63,1085.57 1486.54,1097.29 1482.30,1103.41 1476.23,1111.94 1471.44,1118.67 1468.55,1121.94 1466.04,1124.40 1463.56,1126.63 1461.20,1128.47" />
+        <lane id="E7_1_2" index="2" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="73.24" shape="1503.21,1068.24 1494.25,1080.48 1491.99,1083.75 1483.90,1095.47 1479.68,1101.57 1473.63,1110.08 1468.94,1116.67 1466.23,1119.74 1463.86,1122.06 1461.50,1124.17 1459.23,1125.95" />
+        <lane id="E7_1_3" index="3" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="73.24" shape="1500.63,1066.35 1491.64,1078.63 1489.36,1081.93 1481.27,1093.65 1477.06,1099.73 1471.02,1108.23 1466.43,1114.68 1463.91,1117.53 1461.67,1119.73 1459.45,1121.72 1457.26,1123.43" />
+    </edge>
+    <edge id="off_R4_1" from="1006" to="250708051" priority="3" type="highway.residential" spreadType="center" shape="1507.98,1064.44 1514.94,1070.78 1550.00,1095.98 1576.17,1113.79">
+        <lane id="off_R4_1_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="68.60" shape="1515.57,1071.23 1550.00,1095.98 1571.66,1110.72" />
+    </edge>
+    <edge id="on_R6" from="250700344" to="1006" priority="3" type="highway.residential" spreadType="center" shape="1413.32,993.36 1419.57,998.29 1464.54,1033.66 1477.48,1042.10 1489.72,1051.07 1493.14,1053.57 1507.98,1064.44">
+        <lane id="on_R6_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship cable_car subway" speed="13.89" length="99.51" shape="1420.33,998.89 1464.54,1033.66 1477.48,1042.10 1489.72,1051.07 1493.14,1053.57 1499.92,1058.54" />
+    </edge>
+    
+    <tlLogic id="GS_250700248" type="actuated" programID="0" offset="0">
+        <param key="max-gap" value="3.0" /><phase duration="42" state="GGGGGrrr" minDur="30" maxDur="60" />
+        <phase duration="3" state="yyyyyrrr" />
+        <phase duration="42" state="rrrrrGGG" minDur="30" maxDur="60" />
+        <phase duration="3" state="rrrrryyy" />
+    </tlLogic>
+    
+    <junction id="10051" type="dead_end" x="1556.24" y="996.73" incLanes="" intLanes="" shape="1561.54,1000.32 1551.11,992.90">
+        </junction>
+    <junction id="1006" type="traffic_light" x="1507.98" y="1064.44" incLanes="E6_2_0 E6_2_1 E6_2_2 E6_2_3 on_R6_0" intLanes=":1006_0_0 :1006_1_0 :1006_1_1 :1006_1_2 :1006_1_3 :1006_5_0 :1006_6_0 :1006_6_1" shape="1514.49,1072.43 1516.66,1070.04 1515.20,1068.36 1514.96,1067.39 1515.05,1066.34 1515.47,1065.22 1516.22,1064.00 1505.87,1056.47 1504.38,1057.84 1503.56,1058.11 1502.71,1058.10 1501.81,1057.81 1500.87,1057.25 1498.98,1059.83 1500.30,1061.39 1500.52,1062.28 1500.43,1063.25 1500.03,1064.29 1499.34,1065.40 1509.67,1072.97 1511.06,1071.74 1511.83,1071.52 1512.66,1071.56 1513.55,1071.86">
+        <request index="0" response="00000000" foes="00100000" cont="0" />
+        <request index="1" response="00000000" foes="11100000" cont="0" />
+        <request index="2" response="00000000" foes="11100000" cont="0" />
+        <request index="3" response="00000000" foes="11100000" cont="0" />
+        <request index="4" response="00000000" foes="11100000" cont="0" />
+        <request index="5" response="00011111" foes="00011111" cont="0" />
+        <request index="6" response="00011110" foes="00011110" cont="0" />
+        <request index="7" response="00011110" foes="00011110" cont="0" />
+    </junction>
+    <junction id="10061" type="dead_end" x="1459.65" y="1127.65" incLanes="E7_1_0 E7_1_1 E7_1_2 E7_1_3" intLanes="" shape="1464.15,1132.25 1456.27,1122.17">
+        </junction>
+    <junction id="250700344" type="dead_end" x="1413.32" y="993.36" incLanes="" intLanes="" shape="1419.34,1000.14 1421.32,997.63">
+        </junction>
+    <junction id="250708051" type="dead_end" x="1576.17" y="1113.79" incLanes="off_R4_1_0" intLanes="" shape="1579.57,1118.30 1581.47,1115.73">
+        </junction>
+    
+    <connection from="E6_2" to="off_R4_1" fromLane="0" toLane="0" via=":1006_0_0" tl="GS_250700248" linkIndex="0" dir="r" state="O" />
+    <connection from="E6_2" to="E7_1" fromLane="0" toLane="0" via=":1006_1_0" tl="GS_250700248" linkIndex="1" dir="s" state="O" />
+    <connection from="E6_2" to="E7_1" fromLane="1" toLane="1" via=":1006_1_1" tl="GS_250700248" linkIndex="2" dir="s" state="O" />
+    <connection from="E6_2" to="E7_1" fromLane="2" toLane="2" via=":1006_1_2" tl="GS_250700248" linkIndex="3" dir="s" state="O" />
+    <connection from="E6_2" to="E7_1" fromLane="3" toLane="3" via=":1006_1_3" tl="GS_250700248" linkIndex="4" dir="s" state="O" />
+    <connection from="on_R6" to="off_R4_1" fromLane="0" toLane="0" via=":1006_5_0" tl="GS_250700248" linkIndex="5" dir="s" state="o" />
+    <connection from="on_R6" to="E7_1" fromLane="0" toLane="2" via=":1006_6_0" tl="GS_250700248" linkIndex="6" dir="l" state="o" />
+    <connection from="on_R6" to="E7_1" fromLane="0" toLane="3" via=":1006_6_1" tl="GS_250700248" linkIndex="7" dir="l" state="o" />
+    <connection from=":1006_0" to="off_R4_1" fromLane="0" toLane="0" dir="r" state="M" />
+    <connection from=":1006_1" to="E7_1" fromLane="0" toLane="0" dir="s" state="M" />
+    <connection from=":1006_1" to="E7_1" fromLane="1" toLane="1" dir="s" state="M" />
+    <connection from=":1006_1" to="E7_1" fromLane="2" toLane="2" dir="s" state="M" />
+    <connection from=":1006_1" to="E7_1" fromLane="3" toLane="3" dir="s" state="M" />
+    <connection from=":1006_5" to="off_R4_1" fromLane="0" toLane="0" dir="s" state="M" />
+    <connection from=":1006_6" to="E7_1" fromLane="0" toLane="2" dir="l" state="M" />
+    <connection from=":1006_6" to="E7_1" fromLane="1" toLane="3" dir="l" state="M" />
+</net>

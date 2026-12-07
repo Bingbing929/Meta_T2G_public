@@ -1,0 +1,8 @@
+<edgeRelations>
+    <interval begin="0" end="3000">
+        <edgeRelation from="32357772#6" to="762514801#3" probability="0.8786662162385857"/>
+        <edgeRelation from="32357772#6" to="32357772#8" probability="0.12133378376141432"/>
+        <edgeRelation from="762514801#0" to="762514801#3" probability="0.9155479733640884"/>
+        <edgeRelation from="762514801#0" to="32357772#8" probability="0.08445202663591161"/>
+    </interval>
+</edgeRelations>
